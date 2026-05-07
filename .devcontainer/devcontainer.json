@@ -1,0 +1,10 @@
+{
+    "name": "tsframework",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "remoteUser": "kurage",
+
+    "workspaceMount": "source=${localWorkspaceFolder},target=/var/www,type=bind,consistency=cached",
+    "workspaceFolder": "/var/www"
+}
